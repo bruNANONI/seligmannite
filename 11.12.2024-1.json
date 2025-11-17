@@ -1,0 +1,25 @@
+{
+    "name": "Paul Baker",
+    "age": 41,
+    "address": {
+        "street": "Anthony Ways",
+        "city": "New Kellyport",
+        "state": "Nevada",
+        "zip": "79302"
+    },
+    "contact": {
+        "phone": "+1-494-648-7584x6357",
+        "servicePhone": "800211528"
+    },
+    "birthday": "1984-13-01",
+    "ip": "215.126.165.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement card special few eat table. Travel no thus goal to stuff worker author. Few professor assume last race commercial push painting.",
+        "bio": "Court opportunity trouble recent start a drop. Wish point edge test past. So early operation record own."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
