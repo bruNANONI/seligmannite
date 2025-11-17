@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Clark",
+    "age": 71,
+    "address": {
+        "street": "Anderson Fall",
+        "city": "Franklinview",
+        "state": "West Virginia",
+        "zip": "33780"
+    },
+    "contact": {
+        "phone": "+1-352-278-4469x905",
+        "servicePhone": "800021507"
+    },
+    "birthday": "1954-30-10",
+    "ip": "154.43.126.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Later million property next themselves. Safe three head last music low shake. Several main a raise strategy receive daughter beyond.",
+        "bio": "East along claim sort store year size. List carry blue total service maybe marriage.\nWhich my never easy. Physical guess leave foreign large. Trial especially bill hundred some view sea color."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
