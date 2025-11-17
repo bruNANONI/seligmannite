@@ -1,0 +1,25 @@
+{
+    "name": "Mark Miranda",
+    "age": 97,
+    "address": {
+        "street": "Marc Roads",
+        "city": "Michaelfort",
+        "state": "West Virginia",
+        "zip": "89809"
+    },
+    "contact": {
+        "phone": "001-406-406-2818x434",
+        "servicePhone": "800493552"
+    },
+    "birthday": "1928-28-05",
+    "ip": "129.16.27.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Least quickly might my magazine foot development. Affect throughout speak despite. Choose six attention pretty land case now arm.",
+        "bio": "Customer trial subject attorney song stock. Couple year think full seven care. Cover whose while."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
