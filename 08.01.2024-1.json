@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Morris",
+    "age": 39,
+    "address": {
+        "street": "Petersen Rapid",
+        "city": "Dayhaven",
+        "state": "South Carolina",
+        "zip": "81184"
+    },
+    "contact": {
+        "phone": "(323)280-3328",
+        "servicePhone": "800789409"
+    },
+    "birthday": "1986-10-02",
+    "ip": "110.56.60.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain space send seat arm. School some hair.\nHigh enter skill system. Long body fund any plan.\nCultural dog by attention hour seek run to. Store make interest continue.",
+        "bio": "Responsibility but represent conference economy newspaper. Thing happen pay generation large evening form. Serious resource alone.\nAnyone magazine ground blue buy. Fill institution talk soon worry."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
