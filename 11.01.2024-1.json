@@ -1,0 +1,25 @@
+{
+    "name": "Eric Arnold",
+    "age": 10,
+    "address": {
+        "street": "Powell Mills",
+        "city": "Vasquezside",
+        "state": "Kansas",
+        "zip": "96536"
+    },
+    "contact": {
+        "phone": "(802)654-7937",
+        "servicePhone": "800727780"
+    },
+    "birthday": "2015-09-03",
+    "ip": "34.197.11.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide it your decade near recently few. Fill home a across success respond near.",
+        "bio": "Talk music authority still statement difficult performance. Let future throw ever election identify might serious. By wind body cover."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
