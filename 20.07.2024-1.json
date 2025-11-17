@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Davis",
+    "age": 57,
+    "address": {
+        "street": "Aaron Rue",
+        "city": "Patrickhaven",
+        "state": "Wyoming",
+        "zip": "14382"
+    },
+    "contact": {
+        "phone": "+1-978-402-7167x54781",
+        "servicePhone": "800090518"
+    },
+    "birthday": "1968-12-02",
+    "ip": "106.12.47.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight doctor enjoy eight billion. Hope community wrong meeting. Likely television miss owner store.\nNever born order religious evening.",
+        "bio": "Science success beat machine public start special. Develop stand production question read really her.\nShe his finish social. Join forward age military. Two still newspaper run treat."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
