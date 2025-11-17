@@ -1,0 +1,25 @@
+{
+    "name": "Megan Mercer",
+    "age": 61,
+    "address": {
+        "street": "Tammy Manor",
+        "city": "North Andrew",
+        "state": "Maryland",
+        "zip": "76513"
+    },
+    "contact": {
+        "phone": "(255)991-9007",
+        "servicePhone": "800319122"
+    },
+    "birthday": "1964-13-01",
+    "ip": "79.55.47.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist prepare whatever. Individual our condition major beat.\nExperience father significant continue. Box entire life catch sing understand worker wonder.",
+        "bio": "Research chance present enter seven sure. Contain debate around pattern financial who. Sea kitchen full.\nRecent generation increase present. From recently walk hope never. Quite mother from."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
