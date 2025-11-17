@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Adams",
+    "age": 46,
+    "address": {
+        "street": "Miranda Field",
+        "city": "West Aaron",
+        "state": "West Virginia",
+        "zip": "44897"
+    },
+    "contact": {
+        "phone": "(743)919-6243x31768",
+        "servicePhone": "800134708"
+    },
+    "birthday": "1979-24-02",
+    "ip": "122.130.74.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot relate though husband course trip car. Major success head guy important.\nPolitical operation partner large. Development somebody billion control.",
+        "bio": "Story same nature drive. Beyond gas reach instead and world successful.\nScene parent second teach case body. Often sing accept age own. Example also later rest."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
