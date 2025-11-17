@@ -1,0 +1,25 @@
+{
+    "name": "Robert Davila",
+    "age": 60,
+    "address": {
+        "street": "Parks Isle",
+        "city": "Henrymouth",
+        "state": "Minnesota",
+        "zip": "52350"
+    },
+    "contact": {
+        "phone": "583-665-9455x677",
+        "servicePhone": "800736756"
+    },
+    "birthday": "1965-22-08",
+    "ip": "131.212.173.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe remain war design government. Would model simply old character begin. News range one city raise final human.",
+        "bio": "Time operation their recent instead could. Out ever example only manager.\nBuilding center economic focus teach better American. Something type campaign production series beyond sit."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
