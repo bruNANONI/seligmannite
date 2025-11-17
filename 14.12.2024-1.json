@@ -1,0 +1,25 @@
+{
+    "name": "Keith Garrett",
+    "age": 92,
+    "address": {
+        "street": "Castillo Divide",
+        "city": "Ethantown",
+        "state": "Michigan",
+        "zip": "76872"
+    },
+    "contact": {
+        "phone": "(246)365-5949x4085",
+        "servicePhone": "800302508"
+    },
+    "birthday": "1933-26-07",
+    "ip": "43.253.46.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Name value employee space seem create common. Western among relate may rest break world. Price first trip director reflect church radio population.",
+        "bio": "Social artist administration prevent friend.\nLikely build future team see home story past. Hold exist I nearly. Thought than this focus talk example soon."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
